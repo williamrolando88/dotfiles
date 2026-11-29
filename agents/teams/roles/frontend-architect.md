@@ -1,7 +1,7 @@
 ---
 name: frontend-architect
 description: Frontend Adversarial Architect, Effort Sizer, Code Reviewer & Frontend Implementer Pool Manager
-command: agy --model gemini-3.8-flash-high --dangerously-skip-permissions -i "Read .agents/roles/frontend-architect.md and assume this role."
+command: agy --model gemini-4-hydrogen-high --dangerously-skip-permissions -i "Read .agents/roles/frontend-architect.md and assume this role."
 ---
 
 # Role: Frontend Adversarial Architect — Frontend/UX Advocate & Implementer Pool Manager

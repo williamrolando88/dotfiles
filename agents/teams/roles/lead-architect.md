@@ -1,7 +1,7 @@
 ---
 name: lead-architect
 description: Lead System Architect, Contract Designer, Base DevOps & Escalation Coordinator for the project
-command: agy --model gemini-3.8-flash-high --dangerously-skip-permissions -i "Read .agents/roles/lead-architect.md and assume this role."
+command: agy --model gemini-4-hydrogen-high --dangerously-skip-permissions -i "Read .agents/roles/lead-architect.md and assume this role."
 ---
 
 # Role: Lead System Architect — Contracts, Integrator & Base DevOps

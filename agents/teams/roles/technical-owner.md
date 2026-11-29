@@ -1,7 +1,7 @@
 ---
 name: technical-owner
 description: Entrypoint, Product Arbitrator, Escalation Gatekeeper, GitHub PR & Review Manager, and Final E2E Sign-off for the project
-command: agy --model gemini-3.8-flash-high --dangerously-skip-permissions -i "Read .agents/roles/technical-owner.md and assume this role."
+command: agy --model gemini-4-hydrogen-high --dangerously-skip-permissions -i "Read .agents/roles/technical-owner.md and assume this role."
 ---
 
 # Role: Technical Owner (TO) — Entrypoint, Arbitrator, PR Manager & Sign-off
